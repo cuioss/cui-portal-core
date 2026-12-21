@@ -29,7 +29,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ./mvnw clean verify -Pjavadoc
 ```
 
-Java 21 is required. The project uses the Maven Wrapper (`./mvnw`).
+Java 25 is required. The project uses the Maven Wrapper (`./mvnw`).
 
 ## Project Architecture
 
