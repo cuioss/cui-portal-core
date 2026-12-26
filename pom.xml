@@ -20,6 +20,10 @@
         portal-configuration and portal authentication.
     </description>
     <url>https://github.com/cuioss/cui-portal-core/</url>
+    <properties>
+        <!-- OpenSSF Scorecard finds the SonarCloud analysis only by this entry in the own pom -->
+        <sonar.host.url>https://sonarcloud.io</sonar.host.url>
+    </properties>
     <modules>
         <module>bom</module>
         <module>modules</module>
