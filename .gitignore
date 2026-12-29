@@ -9,3 +9,6 @@
 *.project
 .DS_Store
 .asciidoctorconfig.adoc
+
+# Temporary and generated files of coding agents
+.plan/temp/
